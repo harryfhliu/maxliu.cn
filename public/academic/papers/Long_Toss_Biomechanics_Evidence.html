@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>长传球：最虔诚的训练，最薄的证据</title>
+<link rel="canonical" href="https://maxliu.cn/academic/papers/Long_Toss_Biomechanics_Evidence.html">
+<style>
+  :root { --dark:#1a1a2e; --red:#c0392b; --blue:#2980b9; --orange:#d35400; --bg:#fafafa; --card:#fff; --text:#2c3e50; --muted:#7f8c8d; --green:#27ae60; --gold:#b8860b; --purple:#8e44ad; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); line-height:1.85; font-size:15px; }
+  .container { max-width:920px; margin:0 auto; padding:20px; }
+  .hero { background:linear-gradient(135deg,var(--dark),#2c3e50); color:white; padding:44px 32px; border-radius:12px; margin-bottom:24px; text-align:center; }
+  .hero h1 { font-size:1.5em; font-weight:800; margin-bottom:6px; line-height:1.35; }
+  .hero .sub { font-size:0.95em; opacity:0.85; margin-top:8px; }
+  .hero .meta { font-size:0.82em; opacity:0.75; margin-top:6px; }
+  .info-bar { display:grid; grid-template-columns:repeat(auto-fit,minmax(110px,1fr)); gap:8px; margin-bottom:20px; }
+  .info-item { background:var(--card); border-radius:8px; padding:12px; text-align:center; box-shadow:0 1px 4px rgba(0,0,0,0.04); }
+  .info-item .lbl { font-size:0.7em; color:var(--muted); }
+  .info-item .val { font-size:1em; font-weight:700; color:var(--dark); }
+  .section { background:var(--card); border-radius:10px; padding:24px; margin-bottom:18px; box-shadow:0 1px 6px rgba(0,0,0,0.04); border-left:4px solid var(--blue); }
+  .section.red { border-left-color:var(--red); }
+  .section.green { border-left-color:var(--green); }
+  .section.orange { border-left-color:var(--orange); }
+  .section.purple { border-left-color:var(--purple); }
+  .section.gold { border-left-color:var(--gold); }
+  .section h2 { font-size:1.15em; color:var(--dark); margin-bottom:10px; border-bottom:2px solid #eee; padding-bottom:6px; }
+  .section h3 { font-size:1em; color:#34495e; margin:14px 0 6px; }
+  .section ul, .section ol { padding-left:20px; }
+  .section li { margin-bottom:5px; }
+  table { width:100%; border-collapse:collapse; font-size:0.85em; margin:10px 0; }
+  th { background:var(--dark); color:white; padding:8px; text-align:left; }
+  td { padding:6px 8px; border-bottom:1px solid #e8e8e8; vertical-align:top; }
+  tr:nth-child(even) td { background:#f8f9fa; }
+  .svg-container { text-align:center; margin:16px 0; background:#f8f9fa; border-radius:8px; padding:16px; }
+  .svg-container svg { max-width:100%; }
+  .svg-container .caption { font-size:0.78em; color:var(--muted); margin-top:6px; font-style:italic; }
+  .callout { padding:14px 16px; border-radius:8px; margin:12px 0; }
+  .callout-green { background:#eafaf1; border:1px solid var(--green); }
+  .callout-blue { background:#ecf6ff; border:1px solid var(--blue); }
+  .callout-red { background:#fff0f0; border:1px solid var(--red); }
+  .callout-orange { background:#fef5e7; border:1px solid var(--orange); }
+  .callout-purple { background:#f5f0f9; border:1px solid var(--purple); }
+  .tag { display:inline-block; padding:2px 8px; border-radius:10px; font-size:0.7em; font-weight:600; margin-right:4px; }
+  .tag-red { background:#f9d6d5; color:var(--red); }
+  .tag-blue { background:#d4e6f1; color:var(--blue); }
+  .tag-green { background:#d5f5e3; color:var(--green); }
+  .tag-orange { background:#ffeaa7; color:var(--orange); }
+  .tag-purple { background:#ebdef0; color:var(--purple); }
+  .tag-gold { background:#f7efd2; color:var(--gold); }
+  .stat-highlight { display:inline-block; font-family:"SF Mono",monospace; font-size:1.15em; font-weight:800; color:var(--red); }
+  .footer { text-align:center; padding:20px; color:var(--muted); font-size:0.8em; }
+  .vs-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:14px 0; }
+  .vs-card { padding:14px; border-radius:8px; }
+  .vs-bad { background:#fff0f0; border:1px solid var(--red); }
+  .vs-good { background:#eafaf1; border:1px solid var(--green); }
+  .vs-card h4 { margin-bottom:6px; font-size:0.95em; }
+  .ref { font-size:0.8em; color:#556; line-height:1.7; }
+  .ref li { margin-bottom:8px; }
+  .step { display:flex; gap:10px; margin:12px 0; align-items:flex-start; }
+  .step .num { flex:0 0 28px; height:28px; background:var(--dark); color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:0.85em; font-weight:700; }
+  .quote { border-left:3px solid var(--gold); padding-left:14px; color:#555; font-size:0.9em; margin:12px 0; }
+  @media (max-width:640px) { .container{padding:10px;} .hero{padding:28px 14px;} .section{padding:14px;} .vs-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="hero">
+  <h1>⚾ 长传球：最虔诚的训练，最薄的证据</h1>
+  <div class="sub">180 名日本高中投手 · 95 名美国高中生 · 17 篇长传/球速文献<br>距离每加一档，肘关节的账单怎么算</div>
+  <div class="meta"><strong>第 13 期 · 棒球学术圈 | 17 篇文献（含 2 篇系统综述与 1 篇元分析）</strong></div>
+  <div style="margin-top:14px">
+    <span class="tag tag-red">Long Toss</span>
+    <span class="tag tag-blue">肘外翻力矩</span>
+    <span class="tag tag-orange">UCL 超声</span>
+    <span class="tag tag-green">球速训练方法学</span>
+  </div>
+</div>
+
+<div class="info-bar">
+  <div class="info-item"><div class="val">180 人</div><div class="lbl">日本高中投手超声队列</div></div>
+  <div class="info-item"><div class="val">67.0 m</div><div class="lbl">日本高中生平均长传距离</div></div>
+  <div class="info-item"><div class="val">4.6×</div><div class="lbl">＞65 m 者 UCL 超声异常 OR</div></div>
+  <div class="info-item"><div class="val">7%</div><div class="lbl">自觉减力 25%，肘力矩只降</div></div>
+  <div class="info-item"><div class="val">120 ft</div><div class="lbl">≈36.5 m，「不比投手丘省肘」起点</div></div>
+  <div class="info-item"><div class="val">0 项</div><div class="lbl">「长传提速」对照试验（本期检索）</div></div>
+</div>
+
+<!-- ========== 1 ========== -->
+<div class="section red">
+  <h2>🚨 一句话总结</h2>
+  <p><strong>长传球既不是骗局，也不是神药。它是一把刻度很模糊的尺子。</strong>「多长算长传」「怎么扔」「扔多少」，三件事在职业队、医疗团队、高中球队里各有各的答案；而它最常被宣传的作用——<strong>提升球速</strong>——在同行评议文献里，至今没有一项对照试验直接检验过。</p>
+  <p style="margin-top:10px">但另一面，<strong>它的代价正在被越来越清楚地看见</strong>：2025 年一项对 180 名日本高中投手的横断面研究，第一次把「长传距离 / 轨迹 / 垫步」和「肘关节超声异常」放在同一张表里——距离超过 65 米，UCL 低回声病变的风险高 4.6 倍；用「抛物线 + 垫步」的孩子，肘痛和 UCL 异常的比率明显更高。</p>
+  <div class="callout callout-red" style="margin-top:14px">
+    <strong>三句可以马上用的结论：</strong><br>
+    ① 用力、平直、120 ft（36.5 m）以内的传接球，生物力学上最接近投球，是合理的练习；<br>
+    ② 超过 120 ft 之后，肘部力矩不再「更省」，而 65 m 以上的长传开始和 UCL 超声异常挂上钩；<br>
+    ③ 康复课上说的「五成力」，实际肘力矩还剩 86%——<strong>自觉用力不等于真实负荷</strong>。
+  </div>
+</div>
+
+<!-- ========== 2 ========== -->
+<div class="section blue">
+  <h2>📏 第一层：先有一个坏消息——「长传」根本没有标准</h2>
+  <p><span class="tag tag-blue">Stone 2017</span><span class="tag tag-blue">n=321</span> 美国职业棒球圈（5 支 MLB 球队）里，271 名投手、19 名投手教练、31 名认证运动训练师（ATC）对「多长算长传」给出的答案是：<strong>平均 175 ft（53.3 m）</strong>。而且三种角色的答案显著不同——投手 177 ft、投手教练 177 ft、ATC 只有 157 ft（p=0.048）。</p>
+  <p>更乱的是「怎么扔」：36% 的人说长传是「平直（on a line）」的，70% 说是「非平直 / 有弧度（not on a line）」的——两项相加超过 100%，因为每个人对同一个词的理解本来就不一样。平直组里 28% 用垫步（crow-hop），非平直组里 60% 用垫步。</p>
+  <p>海那边的日本高中生，给的答案又不一样：<strong>平均 67.0 m（≈220 ft）</strong>，最常见的一档是 75 m（246 ft），180 人里 67 人填了 75 m。</p>
+
+  <div class="svg-container">
+    <svg viewBox="0 0 640 268" xmlns="http://www.w3.org/2000/svg">
+      <text x="320" y="18" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1a1a2e">「多长算长传」：不同人群给出的刻度</text>
+      <text x="320" y="35" text-anchor="middle" font-size="10" fill="#7f8c8d">单位：米　·　蓝＝定义与观察值　·　红＝与肘部异常相关的研究切点</text>
+
+      <!-- 行1 -->
+      <text x="16" y="60" font-size="9.5" fill="#2c3e50">120 ft 实验界线</text>
+      <rect x="136" y="50" width="380" height="13" fill="#eef2f5" rx="2"/>
+      <rect x="136" y="50" width="139" height="13" fill="#a9cce3" rx="2"/>
+      <text x="281" y="60" font-size="9.5" font-weight="700" fill="#2471a3">36.5 m</text>
+      <!-- 行2 -->
+      <text x="16" y="86" font-size="9.5" fill="#2c3e50">MLB 问卷均值</text>
+      <rect x="136" y="76" width="380" height="13" fill="#eef2f5" rx="2"/>
+      <rect x="136" y="76" width="203" height="13" fill="#5dade2" rx="2"/>
+      <text x="345" y="86" font-size="9.5" font-weight="700" fill="#2471a3">53.3 m（175 ft）</text>
+      <!-- 行3 -->
+      <text x="16" y="112" font-size="9.5" fill="#2c3e50">平直组长传均值</text>
+      <rect x="136" y="102" width="380" height="13" fill="#eef2f5" rx="2"/>
+      <rect x="136" y="102" width="225" height="13" fill="#5dade2" rx="2"/>
+      <text x="367" y="112" font-size="9.5" font-weight="700" fill="#2471a3">59.1 m</text>
+      <!-- 行4 -->
+      <text x="16" y="138" font-size="9.5" fill="#c0392b" font-weight="700">UCL 异常切点</text>
+      <rect x="136" y="128" width="380" height="13" fill="#fdedec" rx="2"/>
+      <rect x="136" y="128" width="247" height="13" fill="#c0392b" rx="2"/>
+      <text x="389" y="138" font-size="9.5" font-weight="700" fill="#c0392b">65.0 m　OR 4.6</text>
+      <!-- 行5 -->
+      <text x="16" y="164" font-size="9.5" fill="#2c3e50">日本高中生均值</text>
+      <rect x="136" y="154" width="380" height="13" fill="#eef2f5" rx="2"/>
+      <rect x="136" y="154" width="255" height="13" fill="#5dade2" rx="2"/>
+      <text x="397" y="164" font-size="9.5" font-weight="700" fill="#2471a3">67.0 m</text>
+      <!-- 行6 -->
+      <text x="16" y="190" font-size="9.5" fill="#2c3e50">非平直组均值</text>
+      <rect x="136" y="180" width="380" height="13" fill="#eef2f5" rx="2"/>
+      <rect x="136" y="180" width="277" height="13" fill="#5dade2" rx="2"/>
+      <text x="419" y="190" font-size="9.5" font-weight="700" fill="#2471a3">72.8 m</text>
+      <!-- 行7 -->
+      <text x="16" y="216" font-size="9.5" fill="#c0392b" font-weight="700">外翻试验阳性切点</text>
+      <rect x="136" y="206" width="380" height="13" fill="#fdedec" rx="2"/>
+      <rect x="136" y="206" width="315" height="13" fill="#c0392b" rx="2"/>
+      <text x="457" y="216" font-size="9.5" font-weight="700" fill="#c0392b">82.8 m　OR 3.4</text>
+
+      <text x="320" y="242" text-anchor="middle" font-size="9" fill="#7f8c8d">横轴满格按 90 m 计（136 px = 0 m，516 px = 90 m）</text>
+      <text x="320" y="258" text-anchor="middle" font-size="9" fill="#7f8c8d">日本高中生最常填的 75 m（246 ft）未单列，位于「非平直组均值」右侧</text>
+    </svg>
+    <div class="caption">数据：Stone 2017 (OJSM, n=321)；Minami 2025 (Asia Pac J Sports Med Arthrosc Rehabil Technol, n=180)；36.5 m 界线来自 Leafblad 2019 与 Dowling 2018 的实验设置</div>
+  </div>
+
+  <p>不只是「长传」这个词模糊。连<strong>用来做康复的整套间歇投掷计划（ITP）</strong>，2025 年一篇系统综述把 9 套公开程序逐条拆开，完整度平均只有 20 分（满分 30，范围 14–23），起止标准、总量、进阶方式各不相同，且<strong>几乎没有人正式验证过它们有没有效</strong>。<span style="font-size:0.85em;color:#7f8c8d">Langhans 2025, Sports Health</span></p>
+
+  <div class="callout callout-blue">
+    <strong>第一层的意思是：</strong>当家长和教练争论「孩子该不该拉长传」时，双方可能谈论的根本不是同一件事。一个人在说 120 ft 平直传，另一个人在说 75 m 弧线球加垫步。<strong>先把距离、轨迹、垫步这三个变量说清楚，讨论才有意义。</strong>
+  </div>
+</div>
+
+<!-- ========== 3 ========== -->
+<div class="section purple">
+  <h2>🧬 第二层：生物力学——「投球」和「最大距离长传」不是同一个动作</h2>
+  <p><span class="tag tag-purple">Fleisig 2011</span><span class="tag tag-purple">n=17</span> 17 名健康大学投手，每人做四件事：投手丘上 18.4 m 投好球带；平地 37 m 与 55 m 的「用力、平直」传球；平地最大距离传球。三维自动动作分析。</p>
+  <p>结论一句话：<strong>「用力、平直」的平地长传，力学模式与投球相似，是合理的练习；但最大距离的长传会产生更大的力矩和动作改变。</strong></p>
+
+  <table>
+    <tr><th>最大距离投掷时的峰值指标（17 人平均值 ± SD）</th><th>数值</th><th>含义</th></tr>
+    <tr><td>最大肩关节外旋</td><td><strong>180° ± 11°</strong></td><td>肩「拉到底」，比投球更甚</td></tr>
+    <tr><td>最大肘关节屈曲</td><td><strong>109° ± 10°</strong></td><td>肘折得最深，蓄力姿势偏移</td></tr>
+    <tr><td>肩关节内旋力矩</td><td><strong>101 ± 17 N·m</strong></td><td>四项投掷方式中最高</td></tr>
+    <tr><td>肘关节外翻力矩</td><td><strong>100 ± 18 N·m</strong></td><td>四项投掷方式中最高</td></tr>
+    <tr><td>肘关节伸展角速度</td><td><strong>2573 °/s ± 203 °/s</strong></td><td>甩臂末端的峰值速度</td></tr>
+  </table>
+
+  <p>作者还观察到：随着距离增加，球出手瞬间的躯干前倾在减小（动作变了），肩线倾角从投球的接近水平变得越来越斜。<strong>换句话说，为了把球扔到 60 米外，身体会换一套发力方式——而这套方式，并没有被证明能反过来让投手丘上的球更快。</strong></p>
+
+  <p>2021 年一篇长传综述把可能的力学变化总结得更完整：最大距离长传时，会出现<strong>最大肩外旋增加、最大肘屈曲增加、前脚触地时躯干前倾减少</strong>，动力学上表现为<strong>肩内旋力矩增加、肘外翻力矩增加、肘伸展速度增加</strong>。<span style="font-size:0.85em;color:#7f8c8d">Calcei &amp; Freehill 2021</span></p>
+
+  <div class="callout callout-purple">
+    <strong>注意方向：</strong>这些研究测量的是「一次长传时身体发生了什么」，不是「练了半年长传后身体变成了什么」。<strong>前者是力学，后者才是训练效果——后者至今几乎空白。</strong>
+  </div>
+</div>
+
+<!-- ========== 4 ========== -->
+<div class="section orange">
+  <h2>📈 第三层：距离往上加，肘力矩会先涨后平——没有「越远越安全」</h2>
+
+  <p><span class="tag tag-orange">Dowling 2018</span><span class="tag tag-orange">n=95，高中生</span> 95 名美国高中棒球球员，戴惯性传感器袖套，各测 5 次：9、18、27、37、46 m。结果：距离与臂槽（arm slot）、臂速、肩外旋、肘外翻力矩都显著相关（p&lt;.01）。随着距离增加，臂速和肩外旋上升，臂槽下降；<strong>肘外翻力矩一路上升，到 37 m 后进入平台，投 46 m 时并不比 37 m 更高。</strong></p>
+
+  <p><span class="tag tag-orange">Leafblad 2019</span><span class="tag tag-orange">n=60，高中＋大学</span> 60 名健康投手走完一套结构化长传：90、120、150、180 ft 各投，再在投手丘上用最大用力投。结果：<strong>球速随距离每一档都显著变化，但肘力矩没有随距离显著性变化</strong>；而且<strong>投手丘最大用力投球，对肘部施加的力矩并不比 120 ft 及更远的长传更大</strong>。</p>
+
+  <p>同一批研究还发现了一件很实用的事：在长传过程中，<strong>同一名投手自己的数据很稳（ICC&gt;0.75）</strong>，但投手和投手之间差别很大——91% 的人球速的个体间变异系数 &lt;5%，而肘力矩只有 79% 的人达到这个标准。作者的原话是：<em>有些运动员会从个体化的投掷计划中获益。</em></p>
+
+  <div class="callout callout-orange">
+    <strong>三个实验放在一起读：</strong>「用力、平直」的短距离长传（≤120 ft）像一个合格的模仿练习；过了 120 ft，肘力矩不再被「拉得更开」而稀释，至少不亚于投手丘全力投球；而且<strong>球速上去了不等于力矩上去了</strong>——这意味着<strong>你不能用雷达枪判断肘子受了多大累</strong>。
+  </div>
+</div>
+
+<!-- ========== 5 ========== -->
+<div class="section red">
+  <h2>🔍 第四层：「轻点扔」并不轻——自觉用力和真实负荷是两回事</h2>
+  <p><span class="tag tag-red">Melugin 2019</span><span class="tag tag-red">n=60</span> 60 名高中与大学投手，在 120 ft 距离上分别用「最大力量 / 75% 自觉用力 / 50% 自觉用力」各投 5 球，戴同样的传感器袖套测肘外翻力矩，雷达枪测球速。</p>
+  <p>所有指标都随自觉用力下降而下降——<strong>但下降得完全不成比例</strong>：自觉用力每降低 25%，<strong>肘外翻力矩只降低 7%，球速只降低 11%</strong>。也就是说，一个孩子说「我只用了五成力」，他的肘关节实际承受的力矩还剩大约 86%，球速还有 78%。</p>
+
+  <div class="svg-container">
+    <svg viewBox="0 0 640 262" xmlns="http://www.w3.org/2000/svg">
+      <text x="320" y="18" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1a1a2e">「我只用了五成力」：自觉用力 vs 实测负荷</text>
+      <text x="320" y="35" text-anchor="middle" font-size="10" fill="#7f8c8d">以「最大用力」= 100 的相对值　·　n=60　·　120 ft 距离</text>
+
+      <!-- legend -->
+      <rect x="178" y="48" width="12" height="12" fill="#c0392b" rx="2"/><text x="196" y="58" font-size="10" fill="#2c3e50">肘关节外翻力矩</text>
+      <rect x="318" y="48" width="12" height="12" fill="#2980b9" rx="2"/><text x="336" y="58" font-size="10" fill="#2c3e50">球速</text>
+
+      <!-- baseline -->
+      <line x1="64" y1="214" x2="600" y2="214" stroke="#cfd6dc" stroke-width="1"/>
+
+      <!-- 组1 100% -->
+      <text x="130" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2c3e50">自觉 100%</text>
+      <rect x="92" y="94" width="34" height="120" fill="#c0392b" rx="3"/>
+      <text x="109" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="#c0392b">100</text>
+      <rect x="132" y="94" width="34" height="120" fill="#2980b9" rx="3"/>
+      <text x="149" y="88" text-anchor="middle" font-size="10" font-weight="700" fill="#2980b9">100</text>
+
+      <!-- 组2 75% -->
+      <text x="320" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2c3e50">自觉 75%</text>
+      <rect x="282" y="102" width="34" height="112" fill="#c0392b" rx="3"/>
+      <text x="299" y="96" text-anchor="middle" font-size="10" font-weight="700" fill="#c0392b">93</text>
+      <rect x="322" y="107" width="34" height="107" fill="#2980b9" rx="3"/>
+      <text x="339" y="101" text-anchor="middle" font-size="10" font-weight="700" fill="#2980b9">89</text>
+
+      <!-- 组3 50% -->
+      <text x="510" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2c3e50">自觉 50%</text>
+      <rect x="472" y="111" width="34" height="103" fill="#c0392b" rx="3"/>
+      <text x="489" y="105" text-anchor="middle" font-size="10" font-weight="700" fill="#c0392b">86</text>
+      <rect x="512" y="121" width="34" height="93" fill="#2980b9" rx="3"/>
+      <text x="529" y="115" text-anchor="middle" font-size="10" font-weight="700" fill="#2980b9">78</text>
+
+      <text x="320" y="254" text-anchor="middle" font-size="9" fill="#7f8c8d">原文：自觉用力每下降 25%，肘外翻力矩仅下降 7%，球速仅下降 11%（数据由该比例推算）</text>
+    </svg>
+    <div class="caption">数据：Melugin 2019, Am J Sports Med；由「每降 25% → 力矩 −7%、球速 −11%」推算相对值</div>
+  </div>
+
+  <div class="callout callout-red">
+    <strong>这条对康复期孩子最要命：</strong>康复计划里常见的「50% 力度」「75% 力度」，是孩子<strong>自己感觉</strong>的力度。而实测显示，他感觉的「一半」，肘子上还剩八成多。<strong>所以康复负荷必须靠距离、球数、频次来管，不能交给一句「轻点扔」。</strong>
+  </div>
+</div>
+
+<!-- ========== 6 ========== -->
+<div class="section red">
+  <h2>🇯🇵 第五层：2025 年，180 名日本高中投手的肘超声</h2>
+  <p><span class="tag tag-red">Minami 2025</span><span class="tag tag-red">n=180，49 所学校</span> 这是本期最重的一篇。日本京都府 49 所高中的棒球投手，在年度体检时完成问卷、体格检查和肘关节超声（14/15 MHz 线阵探头）。平均年龄 16.2±0.6 岁，平均球龄 8.1±1.8 年。180 人（99%）都常规练长传。</p>
+
+  <table>
+    <tr><th>他们怎么练长传</th><th>数据</th></tr>
+    <tr><td>平均最大距离</td><td><strong>67.0 ± 6.7 m</strong>（≈220 ft）</td></tr>
+    <tr><td>最常见距离</td><td><strong>75 m</strong>（246 ft，67 人填）</td></tr>
+    <tr><td>使用垫步（crow-hop）</td><td><strong>75%</strong>（135/180）</td></tr>
+    <tr><td>非平直轨迹（not on a line）</td><td><strong>58%</strong>（104/180）</td></tr>
+    <tr><td>过去一年因肘痛停练过</td><td><strong>37%</strong>（66/180）</td></tr>
+    <tr><td>超声见 UCL 低回声病变</td><td><strong>9%</strong>（16/180）</td></tr>
+    <tr><td>外翻应力试验阳性（moving valgus）</td><td><strong>12%</strong>（22/180）</td></tr>
+    <tr><td>超声见内上髁异常</td><td>58%（104/180）</td></tr>
+  </table>
+
+  <p>关键结果有四条：</p>
+  <ul>
+    <li><strong>距离越长，肘部检查越容易阳性。</strong>外翻应力试验阳性者平均长传 73.0 m，阴性者 66.2 m（p=0.041）；UCL 低回声者 75.3 m，无病变者 66.2 m（p=0.019）。</li>
+    <li><strong>两条切点：</strong>&gt;65.0 m 的人 UCL 超声异常风险 OR 4.6；&gt;82.8 m 的人外翻应力试验阳性风险 OR 3.4（多变量调整后仍显著）。</li>
+    <li><strong>垫步和肘痛有关：</strong>用垫步的孩子过去一年肘痛 42%，不用的 20%（调整 OR 2.8，95% CI 1.2–6.6）。且垫步组的平均距离本身更长（68.8 vs 61.8 m）。</li>
+    <li><strong>「抛物线」和 UCL 异常强相关：</strong>非平直轨迹者 UCL 低回声 14%，平直轨迹者 1%（调整 OR 10.7）——但作者强调阳性例数少、CI 很宽，这个 OR 很可能被放大。</li>
+  </ul>
+
+  <div class="svg-container">
+    <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg">
+      <text x="320" y="18" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1a1a2e">哪种长传做法与肘部异常相关（调整后 OR）</text>
+      <text x="320" y="35" text-anchor="middle" font-size="10" fill="#7f8c8d">n=180 日本高中投手　·　OR = 1 为无关联　·　横断面研究，相关不等于因果</text>
+
+      <line x1="112" y1="54" x2="112" y2="206" stroke="#b9c4ce" stroke-width="1"/>
+      <rect x="112" y="54" width="488" height="152" fill="#eef2f5" opacity="0.35"/>
+
+      <!-- 行1 OR 10.7 -->
+      <text x="104" y="74" text-anchor="end" font-size="10" fill="#2c3e50">非平直轨迹</text>
+      <text x="104" y="87" text-anchor="end" font-size="9" fill="#c0392b">UCL 低回声</text>
+      <rect x="112" y="62" width="435" height="22" fill="#c0392b" rx="3"/>
+      <text x="554" y="78" font-size="11" font-weight="800" fill="#c0392b">10.7</text>
+
+      <!-- 行2 OR 4.6 -->
+      <text x="104" y="126" text-anchor="end" font-size="10" fill="#2c3e50">长传 ＞65 m</text>
+      <text x="104" y="139" text-anchor="end" font-size="9" fill="#c0392b">UCL 低回声</text>
+      <rect x="112" y="114" width="187" height="22" fill="#e8837a" rx="3"/>
+      <text x="306" y="130" font-size="11" font-weight="800" fill="#c0392b">4.6</text>
+
+      <!-- 行3 OR 3.4 -->
+      <text x="104" y="178" text-anchor="end" font-size="10" fill="#2c3e50">长传 ＞82.8 m</text>
+      <text x="104" y="191" text-anchor="end" font-size="9" fill="#c0392b">外翻试验阳性</text>
+      <rect x="112" y="166" width="138" height="22" fill="#e8837a" rx="3"/>
+      <text x="257" y="182" font-size="11" font-weight="800" fill="#c0392b">3.4</text>
+
+      <line x1="112" y1="206" x2="600" y2="206" stroke="#cfd6dc" stroke-width="1"/>
+      <text x="112" y="222" text-anchor="middle" font-size="9" fill="#7f8c8d">0</text>
+      <text x="275" y="222" text-anchor="middle" font-size="9" fill="#7f8c8d">4</text>
+      <text x="438" y="222" text-anchor="middle" font-size="9" fill="#7f8c8d">8</text>
+      <text x="600" y="222" text-anchor="end" font-size="9" fill="#7f8c8d">OR ≈ 12</text>
+      <text x="320" y="242" text-anchor="middle" font-size="9" fill="#7f8c8d">使用垫步与过去一年肘痛相关（调整 OR 2.8，95% CI 1.2–6.6），未在图中单列</text>
+    </svg>
+    <div class="caption">数据：Minami 2025, Asia Pac J Sports Med Arthrosc Rehabil Technol, 42:90–95</div>
+  </div>
+
+  <p>更耐人寻味的是「没相关」的部分：<strong>单纯的「一年内肘痛」和长传距离不相关</strong>（67.9 vs 66.5 m，p=0.543）。作者的解释是：肘痛是很主观的报告，而超声和应力试验看的是结构。<strong>孩子说不疼，不等于肘子没有问题。</strong></p>
+
+  <div class="callout callout-orange">
+    <strong>别把这篇文章读成「65 米就受伤」：</strong>它是横断面的，OR 来自截面比较，无法说明先后——可能是拉得远导致超声异常，也可能是本来肘就不好的孩子更愿意练远传。<strong>作者自己也写了：切点只是描述性的，不是预测阈值。</strong>但它给了家长和教练一个具体、可讨论的参考刻度。
+  </div>
+</div>
+
+<!-- ========== 7 ========== -->
+<div class="section purple">
+  <h2>🤦 第六层：超长传「拉松肩关节」？一项 RCT 说：不比平直长传强</h2>
+  <p>棒球圈流传最广的长传理由之一：投完球肩内旋会丢，拉超长传（ultra-long-toss, ULT）能把肩「拉回来」。<span class="tag tag-purple">Luo 2021</span> 一项随机对照试验把 24 名 NCAA 一级大学投手随机分到 ULT 组（n=13）和平直长传组（n=11），在标准化牛棚投球之后分别做对应投掷，跨 3 天 5 个时间点测肩关节被动活动度。</p>
+  <p>结果：<strong>两组最终的外旋、内旋、总活动度都没有统计学差异</strong>（最终外旋 135° vs 138°，p=0.59；内旋 51° vs 56°，p=0.27）。作者结论直接：<strong>投球后常规使用超长传来恢复活动度，并不优于平直长传。</strong></p>
+  <p>更早一份 2017 年会议摘要（n=16）甚至发现：ULT 组肩内旋从 57° 降到 50°（p=0.002），总活动度不变——作者的推测是「超长传可能造成额外微损伤，让关节囊更紧，而不是更松」。<span style="font-size:0.85em;color:#7f8c8d">（会议摘要，样本小，仅供参考）</span></p>
+
+  <div class="vs-grid">
+    <div class="vs-card vs-bad">
+      <h4 style="color:var(--red)">❌ 棒球圈的口头版本</h4>
+      <p style="font-size:0.88em">「超长传把肩拉松，热完身球就快了，投完也能恢复。」<br><span style="color:#7f8c8d">→ 目前没有对照试验支持「球更快」；「恢复」这一条被一项小样本 RCT 否定。</span></p>
+    </div>
+    <div class="vs-card vs-good">
+      <h4 style="color:var(--green)">✅ 证据支持的版本</h4>
+      <p style="font-size:0.88em">「平直、用心传的短长传本身就能维持肩的活动度；超长距离没有额外的好处，却有时更高的肘部负荷。」<br><span style="color:#7f8c8d">→ 恢复投掷：用平直的，用受控的。</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 8 ========== -->
+<div class="section green">
+  <h2>📊 第七层：那球速到底靠什么？——把有证据的方法摆在一张表上</h2>
+  <p>长传最常被当成「提速工具」。但本期检索（Europe PMC 标题/摘要检索＋引文追踪）<strong>没有找到一项以球速为主要结局、直接检验长传训练本身的对照试验</strong>。与此同时，其他方法有数据——但每个都有代价或硬伤：</p>
+
+  <table>
+    <tr><th>方法</th><th>关键研究</th><th>球速效果</th><th>代价 / 安全信号</th><th>证据等级</th></tr>
+    <tr><td><strong>加重球（2–32 oz）6 周</strong></td><td>Reinold 2018 RCT，38 名 13–18 岁</td><td><strong>+3.3%</strong></td><td>肘肩损伤率升（该程序 24%）；肩外旋 ROM 增加</td><td>Level 1，但样本小</td></tr>
+    <tr><td><strong>轻球（3/4 oz）15 周</strong></td><td>Erickson 2020，44 名 10–17 岁</td><td><strong>+4.8 mph</strong>（95% CI 4.0–5.6）</td><td>0 例肩肘损伤</td><td>Level 4，无对照组，单一机构</td></tr>
+    <tr><td><strong>轻球按年龄分层</strong></td><td>Antonacci 2020，32 名 10–17 岁</td><td>10–12 岁 +3.4；13–14 岁 +5.3；15–17 岁 +5.3 mph</td><td>未见明显安全事件</td><td>Level 2 队列，无对照</td></tr>
+    <tr><td><strong>专项力量（阻力带 / 前臂负荷 / 滑轮 / 重轻球）</strong></td><td>Fredriksen 2024 系统综述，17 项</td><td>3.7–26% 提升，<strong>仅一半显著优于对照</strong></td><td>结论不一致，无一方法最优</td><td>系统综述</td></tr>
+    <tr><td><strong>上肢超等长（药球等）</strong></td><td>Garcia-Carrillo 2023 元分析，35 项 / 1412 人</td><td>专项投掷表现 ES 0.55（95% CI 0.25–0.86）</td><td>仅 1 例报告受伤</td><td>元分析，GRADE 证据质量低~极低</td></tr>
+    <tr><td><strong>长传训练本身</strong></td><td>本期检索未见对照试验</td><td><strong>无直接证据</strong></td><td>见第五层：距离与肘部异常相关</td><td><strong>证据空白</strong></td></tr>
+  </table>
+
+  <div class="callout callout-green">
+    <strong>这张表的读法：</strong>没有一种「球速神器」。真正在文献里反复出现的两个条件很简单——<strong>周期够长（≥6 周）、负荷够大且可控</strong>；而阻力带对青少年和经验少的投手最可能有好处（Fredriksen 2024）。<br>
+    注意：轻球研究没有对照组，不能读成「轻球训练保证安全」；加重球研究是 Level 1，但样本 38 人，损伤率估的并不稳。
+  </div>
+</div>
+
+<!-- ========== 9 ========== -->
+<div class="section green">
+  <h2>🛠 第八层：给教练和家长的六条操盘线</h2>
+  <div class="step">
+    <div class="num">1</div>
+    <div><strong>距离红线：120 ft（≈36.5 m）。</strong>平直、用力的传接球最像投球，是合理的练习；超过这条线，肘力矩不再更省，且 65 m 以上开始与 UCL 超声异常相关。日常训练不必追 75 m。</div>
+  </div>
+  <div class="step">
+    <div class="num">2</div>
+    <div><strong>轨迹：优先 on a line。</strong>非平直轨迹与 UCL 异常强相关（非平直组 14% vs 平直组 1%，调整 OR 10.7，CI 宽）。「拉出抛物线」不是必练动作。</div>
+  </div>
+  <div class="step">
+    <div class="num">3</div>
+    <div><strong>垫步：别让「跳步全力拉」变成每日日常。</strong>用垫步者过去一年肘痛 42% vs 20%（调整 OR 2.8）。如果练，放在有监督的专项里、控量。</div>
+  </div>
+  <div class="step">
+    <div class="num">4</div>
+    <div><strong>别用「你轻点扔」来管负荷。</strong>自觉 50% 用力 ≈ 实测肘力矩 86%、球速 78%。康复期用距离、球数、频次来定量，用记录代替感觉。</div>
+  </div>
+  <div class="step">
+    <div class="num">5</div>
+    <div><strong>孩子说「肘不疼」不等于没事。</strong>此研究里「一年内肘痛」与距离不相关，但超声和应力试验有关——常规体检比口头问诊更早发现问题。</div>
+  </div>
+  <div class="step">
+    <div class="num">6</div>
+    <div><strong>提速押在有证据的地方。</strong>力量/超等长训练、受监督的轻球或加重球项目周期 ≥6 周；把长传放回它最擅长的位置——热身、维持活动度、康复通道的一部分——而不是「球速神器」。</div>
+  </div>
+</div>
+
+<!-- ========== 10 ========== -->
+<div class="section gold">
+  <h2>⚖️ 方法与局限：这一期不能说的话</h2>
+  <ul>
+    <li><strong>核心的 Minami 2025 是横断面研究。</strong>它只能说明「长传距离/技术」与「当下的超声/体检异常」相关，<strong>不能证明因果，也不能说「超过 65 m 就一定会伤」</strong>。OR 来自截面比较，切点是作者用 ROC 在该样本内描述性给出的，不是预测标准。</li>
+    <li><strong>阳性事件很少。</strong>UCL 低回声只有 16 人，「非平直轨迹」的 OR 10.7 置信区间很宽，作者自己认为可能被高估。样本来自日本京都府 49 所高中，且入组要求「当前能投球」，可能低估真实损伤负担。</li>
+    <li><strong>生物力学研究是小样本实验室研究。</strong>Fleisig 2011 只有 17 人；Dowling/Leafblad/Melugin 用传感器袖套（惯性测量单元）与动作捕捉系统测得的数据不能直接互换；这些是「一次投掷时」的负荷，不是「长期训练后」的损伤风险。</li>
+    <li><strong>「无 RCT 证明长传提速」≠「长传提速无效」。</strong>它是文献空白。本期检索范围是 Europe PMC 的标题/摘要与引文追踪；不排除有未收录在其中的小样本研究。</li>
+    <li><strong>轻球、超等长训练的证据等级不高。</strong>轻球研究为 Level 4 无对照病例系列；超等长元分析的 GRADE 证据质量为低到极低。</li>
+    <li><strong>中国本土数据完全缺失。</strong>本期用的是美国、日本的数据；中国青少年棒球的训练习惯、投球量、医疗条件不同，迁移时要谨慎。</li>
+  </ul>
+</div>
+
+<!-- ========== 11 ========== -->
+<div class="section">
+  <h2>🔗 与往期的关系</h2>
+  <ul>
+    <li><strong>第 9 期（加重球）</strong>：为了球速加练，风险与收益并不对等。</li>
+    <li><strong>第 10 期（Tommy John）</strong>：伤到需要手术，代价要背很多年。</li>
+    <li><strong>第 1–3 期（过度使用 / 球数 / 球种）</strong>：练太多，身体先报警。</li>
+    <li><strong>第 13 期（本期）</strong>：把棒球圈另一个「默认动作」——长传——也放到证据秤上。</li>
+  </ul>
+  <p style="margin-top:8px">第 9 期我们批评了「加重球 = 球速神器」的叙事；这一期是同一个问题的另一面：<strong>不是所有流传很广的训练都坏，但每一样都该被算清楚剂量。</strong></p>
+</div>
+
+<!-- ========== 12 ========== -->
+<div class="section">
+  <h2>📚 参考文献</h2>
+  <ol class="ref">
+    <li>Minami M, Kida Y, Onishi O, Hoshika S, Sugaya H, Takahashi K, Freehill MT. Effect of long-toss throwing on elbow injuries in high school baseball pitchers. <em>Asia Pac J Sports Med Arthrosc Rehabil Technol</em>. 2025;42:90-95. doi:10.1016/j.asmart.2025.09.001　<span style="color:var(--red)">（本期核心数据源）</span></li>
+    <li>Fleisig GS, Bolt B, Fortenbaugh D, Wilk KE, Andrews JR. Biomechanical comparison of baseball pitching and long-toss: implications for training and rehabilitation. <em>J Orthop Sports Phys Ther</em>. 2011;41(5):296-303. doi:10.2519/jospt.2011.3568</li>
+    <li>Dowling B, McNally MP, Laughlin WA, Onate JA. Changes in throwing arm mechanics at increased throwing distances during structured long-toss. <em>Am J Sports Med</em>. 2018;46(12):3002-3006. doi:10.1177/0363546518795892</li>
+    <li>Leafblad ND, Larson DR, Fleisig GS, Conte S, Fealy SA, Dines JS, D'Angelo J, Camp CL. Variability in baseball throwing metrics during a structured long-toss program: does one size fit all or should programs be individualized? <em>Sports Health</em>. 2019;11(6):535-542. doi:10.1177/1941738119869945</li>
+    <li>Melugin HP, Larson DR, Fleisig GS, et al. Baseball pitchers' perceived effort does not match actual measured effort during a structured long-toss throwing program. <em>Am J Sports Med</em>. 2019;47(8):1949-1954. doi:10.1177/0363546519850560</li>
+    <li>Stone AV, Mannava S, Patel A, Marquez-Lara A, Freehill MT. Defining the long-toss: a professional baseball epidemiological study. <em>Orthop J Sports Med</em>. 2017;5(2):2325967116686773. doi:10.1177/2325967116686773</li>
+    <li>Calcei JG, Freehill MT. The science and biomechanics of long-toss. <em>Curr Rev Musculoskelet Med</em>. 2021;14(3):224-231. doi:10.1007/s12178-021-09706-7</li>
+    <li>Luo TD, Sciascia AD, Stone AV, et al. The effect of straight-line long-toss versus ultra-long-toss throwing on passive glenohumeral range of motion recovery after pitching. <em>Sports Health</em>. 2021;13(3):237-244. doi:10.1177/1941738120980016</li>
+    <li>Luo TD, Naugher G, Stone A, et al. Ultra-long-toss vs straight-line throwing for glenohumeral range of motion recovery in collegiate baseball pitchers [conference abstract]. <em>Orthop J Sports Med</em>. 2017;5(3 suppl). PMC5542142</li>
+    <li>Reinold MM, Macrina LC, Fleisig GS, Aune K, Andrews JR. Effect of a 6-week weighted baseball throwing program on pitch velocity, pitching arm biomechanics, passive range of motion, and injury rates. <em>Sports Health</em>. 2018;10(4):327-333. doi:10.1177/1941738118779909</li>
+    <li>Erickson BJ, Atlee TR, Chalmers PN, et al. Training with lighter baseballs increases velocity without increasing the injury risk. <em>Orthop J Sports Med</em>. 2020;8(3):2325967120910503. doi:10.1177/2325967120910503</li>
+    <li>Antonacci C, Atlee TR, Chalmers PN, et al. Interaction between age and change in velocity during a baseball training program. <em>Orthop J Sports Med</em>. 2020;8(6):2325967120927939. doi:10.1177/2325967120927939</li>
+    <li>Fredriksen AB, van den Tillaar R. The effect of specific strength training on throwing velocity in overarm throwing: a systematic review. <em>Sports Med Open</em>. 2024;10(1):122. doi:10.1186/s40798-024-00785-7</li>
+    <li>Garcia-Carrillo E, Ramirez-Campillo R, Thapa RK, Afonso J, Granacher U, Izquierdo M. Effects of upper-body plyometric training on physical fitness in healthy youth and young adult participants: a systematic review with meta-analysis. <em>Sports Med Open</em>. 2023;9:93. doi:10.1186/s40798-023-00631-2</li>
+    <li>Langhans MT, Boos AM, Iyer S, et al. Current state of baseball interval throwing programs: a systematic review of content, structure, and variability of published throwing programs. <em>Sports Health</em>. 2025;17(6):1214-1224. doi:10.1177/19417381251333402</li>
+    <li>Caldwell JE, Alexander FJ, Ahmad CS. Weighted-ball velocity enhancement programs for baseball pitchers: a systematic review. <em>Orthop J Sports Med</em>. 2019;7(2):2325967118825469. doi:10.1177/2325967118825469</li>
+    <li>Melugin HP, Smart A, Verhoeven M, Dines JS, Camp CL. The evidence behind weighted ball throwing programs for the baseball player: do they work and are they safe? <em>Curr Rev Musculoskelet Med</em>. 2021;14(1):88-94. doi:10.1007/s12178-020-09686-0</li>
+  </ol>
+</div>
+
+<div class="footer">
+  ⚾ 棒球学术圈 · 第 13 期　|　於菟子 Max 爱棒球<br>
+  ⚕️ 科普内容，不构成医疗建议
+</div>
+
+</div>
+</body>
+</html>
